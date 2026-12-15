@@ -1,0 +1,18 @@
+ID
+    ConflictingTypedef
+AUTHOR
+    Albert Astals Cid <aacid@kde.org>
+DATE
+    2025-03-23
+TITLE
+    Fix build
+DESCRIPTION
+    Changes src/server/drm_fourcc.h.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    b7f447bf39e5dba5f7c22f024c9a25f0bd927f0e171c33e1c61c3bd0e6060e062ad52094f72fdf05532c66d65e337d6ef9b8401b0420c7fb24cebef7741adc12
+ORDER
+    10
+STRIPLEVEL
+    1

@@ -1,0 +1,18 @@
+ID
+    NoBackend
+AUTHOR
+    Andreas Cord-Landwehr <cordlandwehr@kde.org>
+DATE
+    2024-10-13
+TITLE
+    Provide SONNET_NO_BACKENDS option to deactivate build failures with no backends
+DESCRIPTION
+    Changes CMakeLists.txt, src/plugins/CMakeLists.txt.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    31bd594c79ef23a03189dd047f6ce556188e25c394c4caf759f191abadf68917097e6c17705979b18c0d0a1e16fd723ca1440d66fe636ed465fb98000bc98162
+ORDER
+    10
+STRIPLEVEL
+    1
