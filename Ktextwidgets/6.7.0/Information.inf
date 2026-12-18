@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/ktextwidgets
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
         @QtLibraries-Main:Qtspeech>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kcompletion>=6.0.0 ~ <7.0.0
