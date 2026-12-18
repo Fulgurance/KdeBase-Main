@@ -81,6 +81,16 @@ DESCRIPTORS
     selinux:
         label: policy
 
+    target:       /usr/libexec/kf6/kauth/kauth-policy-gen
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
     target:       /usr/sbin/*
     type:         file
     user:         root
