@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/purpose
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Knotifications>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Knotifications>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0

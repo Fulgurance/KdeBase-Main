@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kauth
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
 OPTIONS
     name: Polkit-Kde-Agent-1
     description: Enable polkit-kde-agent-1 support

@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/polkit-qt-1
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @SecuritySoftwares-Main:Polkit>=123.0.0
-        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @SecuritySoftwares-Main:Polkit>=123.0.0
+    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
 OPTIONS
     name: Qt5
     description: Enable qt5 support

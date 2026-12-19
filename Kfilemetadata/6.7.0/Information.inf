@@ -11,5 +11,5 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kfilemetadata
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @KdeBase-Main:Ki18n>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @KdeBase-Main:Ki18n>=6.0.0 ~ <7.0.0

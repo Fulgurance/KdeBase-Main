@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/ksvg
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtsvg>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kcolorscheme>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtsvg>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kcolorscheme>=6.0.0 ~ <7.0.0

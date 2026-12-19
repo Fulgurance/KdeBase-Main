@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kguiaddons
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtwayland>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Plasma-Wayland-Protocols>=1.10.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtwayland>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Plasma-Wayland-Protocols>=1.10.0

@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kxmlgui
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kglobalaccel>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kitemviews>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kglobalaccel>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kitemviews>=6.0.0 ~ <7.0.0
