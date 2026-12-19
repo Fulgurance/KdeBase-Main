@@ -19,8 +19,3 @@ DEPENDENCIES
         @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kfilemetadata>=6.0.0 ~ <7.0.0
         @BaseLibraries-Main:Lmdb>=0.9.31
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

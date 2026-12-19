@@ -14,8 +14,3 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeBase-Main:Kconfig>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kitemmodels>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

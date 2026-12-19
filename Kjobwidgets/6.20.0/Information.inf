@@ -17,8 +17,3 @@ DEPENDENCIES
         @KdeBase-Main:Kcoreaddons>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Knotifications>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kwidgetsaddons>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -14,15 +14,9 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
         @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Polkit-Kde-Agent-1
     description: Enable polkit-kde-agent-1 support
     active: true
     dependencies:
         @KdeBase-Main:Polkit-Kde-Agent-1>=6.0.0 ~ <7.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

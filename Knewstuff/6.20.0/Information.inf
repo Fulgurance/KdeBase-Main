@@ -18,8 +18,3 @@ DEPENDENCIES
         @KdeBase-Main:Syndication>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kpackage>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kirigami>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

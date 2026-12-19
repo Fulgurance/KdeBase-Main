@@ -17,8 +17,3 @@ DEPENDENCIES
         @KdeBase-Main:Kglobalaccel>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kitemviews>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

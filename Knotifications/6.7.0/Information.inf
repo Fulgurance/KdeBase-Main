@@ -17,8 +17,3 @@ DEPENDENCIES
         @MultimediaLibraries-Main:Phonon>=4.11.1
         @KdeBase-Main:Kwindowsystem>=6.0.0 ~ <7.0.0
         @MultimediaLibraries-Main:Libcanberra>=0.30.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

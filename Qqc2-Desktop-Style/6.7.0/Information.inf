@@ -15,8 +15,3 @@ DEPENDENCIES
         @KdeBase-Main:Kirigami>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kconfig>=6.0.0 ~ <7.0.0
         @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

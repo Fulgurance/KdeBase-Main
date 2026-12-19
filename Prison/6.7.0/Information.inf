@@ -18,8 +18,3 @@ DEPENDENCIES
         @GraphicsLibraries-Main:Qrencode>=4.1.1
         @GraphicsLibraries-Main:Zxing-Cpp>=2.3.0
         @BaseLibraries-Main:Libdmtx>=0.7.7
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

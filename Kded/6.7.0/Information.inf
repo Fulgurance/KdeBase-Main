@@ -17,8 +17,3 @@ DEPENDENCIES
         @KdeBase-Main:Kcrash>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kservice>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kdbusaddons>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

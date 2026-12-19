@@ -20,8 +20,3 @@ DEPENDENCIES
         @KdeBase-Main:Kded>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Solid>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kauth>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

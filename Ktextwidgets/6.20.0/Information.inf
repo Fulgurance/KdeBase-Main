@@ -16,8 +16,3 @@ DEPENDENCIES
         @QtLibraries-Main:Qtspeech>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kcompletion>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Sonnet>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

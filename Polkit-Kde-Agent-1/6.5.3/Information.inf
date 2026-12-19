@@ -14,8 +14,3 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeBase-Main:Polkit-Qt-1>=0.114.0
         @KdeBase-Main:Kiconthemes>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

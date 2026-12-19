@@ -15,8 +15,3 @@ DEPENDENCIES
         @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Breeze-Icons>=6.0.0 ~ <7.0.0
         @QtLibraries-Main:Qtsvg>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

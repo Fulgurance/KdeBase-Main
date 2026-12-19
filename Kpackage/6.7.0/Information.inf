@@ -15,8 +15,3 @@ DEPENDENCIES
         @KdeBase-Main:Karchive>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Ki18n>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kdoctools>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
