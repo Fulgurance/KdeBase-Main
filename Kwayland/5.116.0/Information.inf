@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kwayland
 VERSION
@@ -7,10 +5,12 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt-style API to interact with the wayland-client and wayland-server API
+    Wraps Wayland client interfaces for applications built with the Qt framework.
 WEBSITE
     https://github.com/KDE/kwayland
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=5.0.0
     @QtLibraries-Main:Qtwayland>=5.0.0 ~ <6.0.0
+MULTIPLEVERSIONS
+    major

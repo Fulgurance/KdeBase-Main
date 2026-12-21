@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kuserfeedback
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Framework for collecting user feedback for apps via telemetry and surveys
+    Collects optional user feedback and displays surveys within participating applications.
 WEBSITE
     https://github.com/KDE/kuserfeedback
 DEPENDENCIES

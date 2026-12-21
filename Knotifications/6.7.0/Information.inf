@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Knotifications
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Cross-platform library for creating popup notifications
+    Delivers application events through desktop messages, sounds and other alerts.
 WEBSITE
     https://github.com/KDE/knotifications
 DEPENDENCIES

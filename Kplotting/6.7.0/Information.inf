@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kplotting
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Data plotting
+    Displays scientific data in two-dimensional plots inside Qt application windows.
 WEBSITE
     https://github.com/KDE/kplotting
 DEPENDENCIES

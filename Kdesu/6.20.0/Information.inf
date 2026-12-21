@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kdesu
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    User interface for running shell commands with root privileges
+    Runs applications under another user account after requesting authentication.
 WEBSITE
     https://github.com/KDE/kdesu
 DEPENDENCIES

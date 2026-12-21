@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Krunner
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Framework for Plasma runners
+    Exposes a plugin interface for desktop search results and executable actions.
 WEBSITE
     https://github.com/KDE/krunner
 DEPENDENCIES

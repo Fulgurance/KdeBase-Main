@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Breeze-Icons
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Freedesktop.org compatible icon theme
+    Installs the Breeze icon collection for consistent application and desktop artwork.
 WEBSITE
     https://github.com/KDE/breeze-icons
 DEPENDENCIES

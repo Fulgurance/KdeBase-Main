@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kbookmarks
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Bookmarks management library
+    Manages saved web addresses, folders and bookmark menus for desktop applications.
 WEBSITE
     https://github.com/KDE/kbookmarks
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Ki18n
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Libraries for Gettext-based text internationalization and data about countries and timezones
+    Translates application messages and formats text for different languages and regions.
 WEBSITE
     https://github.com/KDE/ki18n
 DEPENDENCIES

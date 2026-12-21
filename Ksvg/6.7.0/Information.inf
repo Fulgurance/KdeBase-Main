@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Ksvg
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Components for handling SVGs
+    Renders themed SVG elements and caches the resulting images for desktop interfaces.
 WEBSITE
     https://github.com/KDE/ksvg
 DEPENDENCIES

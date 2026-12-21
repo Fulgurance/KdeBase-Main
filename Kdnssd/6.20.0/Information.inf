@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kdnssd
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Network service discovery using Zeroconf
+    Discovers and advertises local network services using multicast DNS and DNS-SD.
 WEBSITE
     https://github.com/KDE/kdnssd
 DEPENDENCIES

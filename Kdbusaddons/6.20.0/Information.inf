@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kdbusaddons
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Convenience classes for D-Bus
+    Simplifies communication between Qt applications and services over the D-Bus bus.
 WEBSITE
     https://github.com/KDE/kdbusaddons
 DEPENDENCIES

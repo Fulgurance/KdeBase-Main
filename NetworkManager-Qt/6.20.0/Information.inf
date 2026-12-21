@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     NetworkManager-Qt
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt wrapper for NetworkManager DBus API
+    Lets Qt applications query and manage network connections through NetworkManager.
 WEBSITE
     https://github.com/KDE/networkmanager-qt
 DEPENDENCIES

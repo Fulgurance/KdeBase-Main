@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     ModemManager-Qt
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt wrapper for ModemManager DBus API
+    Connects Qt applications to ModemManager for mobile broadband device management.
 WEBSITE
     https://github.com/KDE/modemmanager-qt
 DEPENDENCIES

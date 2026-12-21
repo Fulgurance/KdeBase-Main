@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Baloo
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    File indexing and file search framework for KDE Plasma
+    Indexes file names and content to support fast desktop searches across local storage.
 WEBSITE
     https://github.com/KDE/baloo
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Attica
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt library that implements the Open Collaboration Services API
+    Connects applications to online services using the Open Collaboration Services API.
 WEBSITE
     https://github.com/KDE/attica
 DEPENDENCIES

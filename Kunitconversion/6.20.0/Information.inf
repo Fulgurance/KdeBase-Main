@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kunitconversion
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Converting physical units
+    Converts quantities between measurement units and formats the resulting values.
 WEBSITE
     https://github.com/KDE/kunitconversion
 DEPENDENCIES

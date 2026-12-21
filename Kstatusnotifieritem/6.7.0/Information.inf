@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kstatusnotifieritem
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Implementation of Status Notifier Items
+    Displays application status and action menus in the desktop notification area.
 WEBSITE
     https://github.com/KDE/kstatusnotifieritem
 DEPENDENCIES

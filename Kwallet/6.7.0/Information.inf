@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kwallet
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Safe desktop-wide storage for passwords
+    Stores passwords and other application secrets in the user's encrypted desktop wallet.
 WEBSITE
     https://github.com/KDE/kwallet
 DEPENDENCIES

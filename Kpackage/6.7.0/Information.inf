@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kpackage
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Installation and loading of additional content packages
+    Loads and manages packages of resources used by desktop plugins and extensions.
 WEBSITE
     https://github.com/KDE/kpackage
 DEPENDENCIES

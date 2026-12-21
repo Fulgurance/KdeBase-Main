@@ -1,5 +1,3 @@
-PORT
-    KdeBase-Main
 NAME
     Kcompletion
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Powerful completion framework including completion-enabled lineedit and combobox
+    Completes partial text entries from a set of possible values in input widgets.
 WEBSITE
     https://github.com/KDE/kcompletion
 DEPENDENCIES
