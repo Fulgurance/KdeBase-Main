@@ -11,10 +11,8 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=5.0.0
-    @QtLibraries-Main:Qtdeclarative>=5.0.0 ~ <6.0.0
-    @QtLibraries-Main:Qtwayland>=5.0.0 ~ <6.0.0
+    @QtLibraries-Main:Qtdeclarative[5]>=5.0.0
+    @QtLibraries-Main:Qtwayland[5]>=5.0.0
     @QtLibraries-Main:Qtx11extras>=5.0.0 ~ <6.0.0
-    @QtLibraries-Main:Qttools>=5.0.0 ~ <6.0.0
+    @QtLibraries-Main:Qttools[5]>=5.0.0
     @KdeBase-Main:Plasma-Wayland-Protocols>=1.10.0
-MULTIPLEVERSIONS
-    major

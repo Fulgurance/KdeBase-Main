@@ -11,6 +11,6 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtspeech>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtspeech[6]>=6.0.0
     @KdeBase-Main:Kcompletion>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Sonnet>=6.0.0 ~ <7.0.0

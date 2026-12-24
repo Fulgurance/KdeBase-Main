@@ -10,9 +10,9 @@ WEBSITE
     https://github.com/KDE/kguiaddons
 DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtwayland>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtwayland[6]>=6.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.0.0
     @KdeBase-Main:Plasma-Wayland-Protocols>=1.10.0

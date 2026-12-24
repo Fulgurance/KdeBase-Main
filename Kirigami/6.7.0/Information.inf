@@ -10,5 +10,5 @@ WEBSITE
     https://github.com/KDE/kirigami
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-    @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtsvg>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.0.0
+    @QtLibraries-Main:Qtsvg[6]>=6.0.0

@@ -11,7 +11,7 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.0.0
     @KdeBase-Main:Kcolorscheme>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kcodecs>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kwidgetsaddons>=6.0.0 ~ <7.0.0

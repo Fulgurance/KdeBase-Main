@@ -11,7 +11,7 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.0.0
     @MultimediaLibraries-Main:Phonon>=4.11.1
-    @KdeBase-Main:Kwindowsystem>=6.0.0 ~ <7.0.0
-    @MultimediaLibraries-Main:Libcanberra>=0.30.0
+    @KdeBase-Main:Kwindowsystem[6]>=6.0.0
+    @MultimediaLibraries-Main:Libcanberra>=0.30

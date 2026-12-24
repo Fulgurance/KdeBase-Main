@@ -12,6 +12,6 @@ DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0(Xcb)
-    @KdeBase-Main:Kwindowsystem>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.0.0(Xcb)
+    @KdeBase-Main:Kwindowsystem[6]>=6.0.0
     @KdeBase-Main:Kcoreaddons>=6.0.0 ~ <7.0.0

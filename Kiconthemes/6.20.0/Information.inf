@@ -12,4 +12,4 @@ DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Breeze-Icons>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtsvg>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtsvg[6]>=6.0.0
