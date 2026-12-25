@@ -1,0 +1,21 @@
+NAME
+    Kguiaddons
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Adds reusable graphics, input and window handling utilities to Qt applications.
+WEBSITE
+    https://github.com/KDE/kguiaddons
+DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:Libxcb>=1.16
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtwayland[6]>=6.10.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @KdeBase-Main:Plasma-Wayland-Protocols>=1.19.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @GraphicsLibraries-Main:Wayland>=1.22.0
+    @GraphicsLibraries-Main:Wayland-Protocols>=1.46

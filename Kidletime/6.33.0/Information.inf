@@ -1,0 +1,17 @@
+NAME
+    Kidletime
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Reports periods of keyboard and pointer inactivity to desktop applications.
+WEBSITE
+    https://github.com/KDE/kidletime
+DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:Libxcb>=1.16
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtwayland[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

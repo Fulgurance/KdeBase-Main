@@ -1,0 +1,15 @@
+NAME
+    Kunitconversion
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Converts quantities between measurement units and formats the resulting values.
+WEBSITE
+    https://github.com/KDE/kunitconversion
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

@@ -1,0 +1,25 @@
+NAME
+    Kwallet
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Stores passwords and other application secrets in the user's encrypted desktop wallet.
+WEBSITE
+    https://github.com/KDE/kwallet
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Knotifications>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kservice>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfigwidgets>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwindowsystem[6]>=6.33.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kdbusaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcrash>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0

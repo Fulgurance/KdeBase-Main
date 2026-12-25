@@ -1,0 +1,14 @@
+NAME
+    Attica
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Connects applications to online services using the Open Collaboration Services API.
+WEBSITE
+    https://github.com/KDE/attica
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

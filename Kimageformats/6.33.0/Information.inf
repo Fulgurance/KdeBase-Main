@@ -1,0 +1,15 @@
+NAME
+    Kimageformats
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Adds image format plugins to extend the files Qt applications can read and write.
+WEBSITE
+    https://github.com/KDE/kimageformats
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

@@ -1,0 +1,21 @@
+NAME
+    Purpose
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Shares files and other content through services selected by the desktop user.
+WEBSITE
+    https://github.com/KDE/purpose
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Knotifications>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kio>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kirigami>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kservice>=6.33.0 ~ <7.0.0

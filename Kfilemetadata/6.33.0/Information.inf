@@ -1,0 +1,20 @@
+NAME
+    Kfilemetadata
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Extracts metadata and searchable text from documents, images and media files.
+WEBSITE
+    https://github.com/KDE/kfilemetadata
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcodecs>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @Utilities-Main:Attr>=2.5.2
+    @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0

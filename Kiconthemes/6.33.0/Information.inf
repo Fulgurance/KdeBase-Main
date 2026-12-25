@@ -1,0 +1,22 @@
+NAME
+    Kiconthemes
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Finds and loads icons from the user's selected desktop theme at the requested size.
+WEBSITE
+    https://github.com/KDE/kiconthemes
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @KdeBase-Main:Kconfigwidgets>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Breeze-Icons>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtsvg[6]>=6.10.0
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0

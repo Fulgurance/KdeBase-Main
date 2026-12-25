@@ -1,0 +1,18 @@
+NAME
+    Solid
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Discovers storage devices and other hardware through a shared desktop interface.
+WEBSITE
+    https://github.com/KDE/solid
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qttools[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @Utilities-Main:Flex>=2.6.4
+    @ProgrammingTools-Main:Bison>=3.8.2
+    @FileSystems-Main:Eudev>=3.2.14

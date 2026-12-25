@@ -1,0 +1,14 @@
+NAME
+    Threadweaver
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Schedules interdependent background jobs across a shared pool of worker threads.
+WEBSITE
+    https://github.com/KDE/threadweaver
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

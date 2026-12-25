@@ -1,0 +1,22 @@
+NAME
+    Frameworkintegration
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Integrates applications built with KDE Frameworks into the active desktop workspace.
+WEBSITE
+    https://github.com/KDE/frameworkintegration
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Knotifications>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Knewstuff>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kiconthemes>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kpackage>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0

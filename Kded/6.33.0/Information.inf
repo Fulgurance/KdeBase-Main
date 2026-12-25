@@ -1,0 +1,19 @@
+NAME
+    Kded
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Hosts background service modules shared by applications across a KDE session.
+WEBSITE
+    https://github.com/KDE/kded
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Kcrash>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kservice>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kdbusaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0

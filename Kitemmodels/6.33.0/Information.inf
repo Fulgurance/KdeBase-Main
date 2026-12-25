@@ -1,0 +1,15 @@
+NAME
+    Kitemmodels
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Extends Qt data models with filtering, grouping and other reusable transformations.
+WEBSITE
+    https://github.com/KDE/kitemmodels
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

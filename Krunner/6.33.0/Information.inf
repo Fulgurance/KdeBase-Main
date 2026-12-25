@@ -1,0 +1,19 @@
+NAME
+    Krunner
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Exposes a plugin interface for desktop search results and executable actions.
+WEBSITE
+    https://github.com/KDE/krunner
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kitemmodels>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwindowsystem[6]>=6.33.0

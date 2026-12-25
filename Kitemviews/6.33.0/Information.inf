@@ -1,0 +1,15 @@
+NAME
+    Kitemviews
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Adds views and delegates for displaying structured data in graphical applications.
+WEBSITE
+    https://github.com/KDE/kitemviews
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qttools[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

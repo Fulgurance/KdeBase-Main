@@ -1,0 +1,23 @@
+NAME
+    Kxmlgui
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Builds application menus and toolbars from XML descriptions and registered actions.
+WEBSITE
+    https://github.com/KDE/kxmlgui
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Kglobalaccel>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfigwidgets>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kitemviews>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kguiaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kiconthemes>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0

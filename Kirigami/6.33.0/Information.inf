@@ -1,0 +1,18 @@
+NAME
+    Kirigami
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Builds adaptive QML interfaces that fit desktop screens and mobile devices.
+WEBSITE
+    https://github.com/KDE/kirigami
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @QtLibraries-Main:Qtsvg[6]>=6.10.0
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @QtLibraries-Main:Qtshadertools[6]>=6.10.0
+    @QtLibraries-Main:Qttools[6]>=6.10.0

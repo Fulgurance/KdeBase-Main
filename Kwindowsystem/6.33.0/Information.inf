@@ -1,0 +1,24 @@
+NAME
+    Kwindowsystem
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Exposes window state, desktop information and window management operations to Qt.
+WEBSITE
+    https://github.com/KDE/kwindowsystem
+DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:Libxcb>=1.16
+    @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
+    @XorgBase-Main:Xcb-Util-Wm>=0.4.2
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @QtLibraries-Main:Qtwayland[6]>=6.10.0
+    @KdeBase-Main:Plasma-Wayland-Protocols>=1.19.0
+    @QtLibraries-Main:Qttools[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @GraphicsLibraries-Main:Wayland>=1.22.0
+    @GraphicsLibraries-Main:Wayland-Protocols>=1.46

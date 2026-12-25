@@ -1,0 +1,16 @@
+NAME
+    Kconfig
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Stores and retrieves application preferences from layered configuration files.
+WEBSITE
+    https://github.com/KDE/kconfig
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @QtLibraries-Main:Qttools[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0

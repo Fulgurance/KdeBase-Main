@@ -1,0 +1,25 @@
+NAME
+    Knewstuff
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Downloads and manages optional themes and extensions from community repositories.
+WEBSITE
+    https://github.com/KDE/knewstuff
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kio>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Attica>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Syndication>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kpackage>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kirigami>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0

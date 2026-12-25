@@ -1,0 +1,17 @@
+NAME
+    Ki18n
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Translates application messages and formats text for different languages and regions.
+WEBSITE
+    https://github.com/KDE/ki18n
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @Utilities-Main:Gettext>=0.22.5
+    @ProgrammingLanguages-Main:Python[3.12]>=3.12.7

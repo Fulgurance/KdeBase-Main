@@ -1,0 +1,15 @@
+NAME
+    Kdbusaddons
+VERSION
+    6.33.0
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Simplifies communication between Qt applications and services over the D-Bus bus.
+WEBSITE
+    https://github.com/KDE/kdbusaddons
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0(Xcb)
+    @QtLibraries-Main:Qttools[6]>=6.10.0
