@@ -9,6 +9,20 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/ktexteditor
 DEPENDENCIES
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Kio>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @QtLibraries-Main:Qtspeech[6]>=6.10.0
+    @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kguiaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kparts>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Sonnet>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Syntax-Highlighting>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kauth>=6.33.0 ~ <7.0.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
     @QtLibraries-Main:Qtbase[6]>=6.10.0
@@ -24,3 +38,8 @@ DEPENDENCIES
     @KdeBase-Main:Syntax-Highlighting>=6.33.0 ~ <7.0.0
     @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0
     @KdeBase-Main:Kauth>=6.33.0 ~ <7.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

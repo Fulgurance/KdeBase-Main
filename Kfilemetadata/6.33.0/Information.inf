@@ -9,6 +9,14 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kfilemetadata
 DEPENDENCIES
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcodecs>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @Utilities-Main:Attr>=2.5.2
+    @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
     @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
     @KdeBase-Main:Kcodecs>=6.33.0 ~ <7.0.0
@@ -18,3 +26,8 @@ DEPENDENCIES
     @Utilities-Main:Attr>=2.5.2
     @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
     @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

@@ -9,14 +9,25 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kauth
 DEPENDENCIES
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+    @QtLibraries-Main:Qttools[6]>=6.10.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
     @QtLibraries-Main:Qtbase[6]>=6.10.0
     @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
     @QtLibraries-Main:Qttools[6]>=6.10.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Polkit-Kde-Agent-1
     description: Enable polkit-kde-agent-1 support
     active: true
     dependencies:
+        @KdeBase-Main:Polkit-Kde-Agent-1>=6.0.0 ~ <7.0.0
+    buildDependencies:
         @KdeBase-Main:Polkit-Kde-Agent-1>=6.0.0 ~ <7.0.0

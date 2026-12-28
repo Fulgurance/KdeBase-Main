@@ -9,9 +9,19 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/syntax-highlighting
 DEPENDENCIES
+    @QtLibraries-Main:Qttools[6]>=6.10.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @ProgrammingLanguages-Main:Perl>=5.40.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
     @QtLibraries-Main:Qttools[6]>=6.10.0
     @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
     @QtLibraries-Main:Qtbase[6]>=6.10.0
     @ProgrammingLanguages-Main:Perl>=5.40.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

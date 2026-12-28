@@ -8,6 +8,11 @@ DESCRIPTION
     Defines Wayland protocol extensions for interactions with the Plasma desktop.
 WEBSITE
     https://github.com/KDE/plasma-wayland-protocols
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

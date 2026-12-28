@@ -9,6 +9,13 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/knotifications
 DEPENDENCIES
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @MultimediaLibraries-Main:Phonon>=4.11.1
+    @KdeBase-Main:Kwindowsystem[6]>=6.33.0
+    @MultimediaLibraries-Main:Libcanberra>=0.30
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
     @QtLibraries-Main:Qtbase[6]>=6.10.0
@@ -17,3 +24,8 @@ DEPENDENCIES
     @MultimediaLibraries-Main:Libcanberra>=0.30
     @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
     @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
