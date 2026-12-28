@@ -10,16 +10,27 @@ WEBSITE
     https://github.com/KDE/breeze-icons
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python[3.12]>=3.12.0
+
     @QtLibraries-Main:Qtbase[6]>=6.0.0
+
     @PythonLibraries-Main:Lxml>=5.3.0(Python-3.12)
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @ProgrammingLanguages-Main:Python[3.12]>=3.12.0
+
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+
     @QtLibraries-Main:Qtbase[6]>=6.0.0
+
     @PythonLibraries-Main:Lxml>=5.3.0(Python-3.12)
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make

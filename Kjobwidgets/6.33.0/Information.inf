@@ -10,20 +10,35 @@ WEBSITE
     https://github.com/KDE/kjobwidgets
 DEPENDENCIES
     @QtLibraries-Main:Qtbase[6]>=6.10.0(Xcb)
+
     @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+
     @KdeBase-Main:Knotifications>=6.33.0 ~ <7.0.0
+
     @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
+
     @QtLibraries-Main:Qttools[6]>=6.10.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
+
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+
     @QtLibraries-Main:Qtbase[6]>=6.10.0(Xcb)
+
     @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
+
     @KdeBase-Main:Knotifications>=6.33.0 ~ <7.0.0
+
     @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
+
     @QtLibraries-Main:Qttools[6]>=6.10.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make

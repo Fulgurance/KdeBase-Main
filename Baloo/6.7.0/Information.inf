@@ -10,22 +10,39 @@ WEBSITE
     https://github.com/KDE/baloo
 DEPENDENCIES
     @QtLibraries-Main:Qtbase[6]>=6.0.0
+
     @KdeBase-Main:Kcrash>=6.0.0 ~ <7.0.0
+
     @KdeBase-Main:Kidletime>=6.0.0 ~ <7.0.0
+
     @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
+
     @KdeBase-Main:Kfilemetadata>=6.0.0 ~ <7.0.0
+
     @BaseLibraries-Main:Lmdb>=0.9.31
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+
     @QtLibraries-Main:Qtbase[6]>=6.0.0
+
     @KdeBase-Main:Kcrash>=6.0.0 ~ <7.0.0
+
     @KdeBase-Main:Kidletime>=6.0.0 ~ <7.0.0
+
     @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
+
     @KdeBase-Main:Kfilemetadata>=6.0.0 ~ <7.0.0
+
     @BaseLibraries-Main:Lmdb>=0.9.31
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make

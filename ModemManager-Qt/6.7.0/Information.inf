@@ -10,14 +10,23 @@ WEBSITE
     https://github.com/KDE/modemmanager-qt
 DEPENDENCIES
     @QtLibraries-Main:Qtbase[6]>=6.0.0
+
     @NetworkingSoftwares-Main:ModemManager>=1.18.12
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
+
     @QtLibraries-Main:Qtbase[6]>=6.0.0
+
     @NetworkingSoftwares-Main:ModemManager>=1.18.12
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
