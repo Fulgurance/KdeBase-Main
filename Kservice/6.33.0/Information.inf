@@ -10,39 +10,22 @@ WEBSITE
     https://github.com/KDE/kservice
 DEPENDENCIES
     @QtLibraries-Main:Qtbase[6]>=6.10.0
-
     @KdeBase-Main:Kcrash>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kdoctools>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
-
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
-
     @QtLibraries-Main:Qtbase[6]>=6.10.0
-
     @KdeBase-Main:Kcrash>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kdoctools>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make

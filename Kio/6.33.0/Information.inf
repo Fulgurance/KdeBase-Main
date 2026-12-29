@@ -10,103 +10,54 @@ WEBSITE
     https://github.com/KDE/kio
 DEPENDENCIES
     @QtLibraries-Main:Qtbase[6]>=6.10.0(Openssl,Xcb)
-
     @KdeBase-Main:Kcrash>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kbookmarks>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kjobwidgets>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kded>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Solid>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kauth>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kservice>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kwindowsystem[6]>=6.33.0
-
     @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kcompletion>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kguiaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kiconthemes>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kitemviews>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kdbusaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
-
     @Utilities-Main:Util-Linux>=2.40.2
-
     @SecuritySoftwares-Main:Acl>=2.3.2
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.30.5
-
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
-
     @QtLibraries-Main:Qtbase[6]>=6.10.0(Openssl,Xcb)
-
     @KdeBase-Main:Kcrash>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kbookmarks>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kjobwidgets>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kded>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Solid>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kauth>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kconfig>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kcoreaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kservice>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kwindowsystem[6]>=6.33.0
-
     @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kcompletion>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kguiaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kiconthemes>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kitemviews>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Kdbusaddons>=6.33.0 ~ <7.0.0
-
     @KdeBase-Main:Karchive>=6.33.0 ~ <7.0.0
-
     @Utilities-Main:Util-Linux>=2.40.2
-
     @SecuritySoftwares-Main:Acl>=2.3.2
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make

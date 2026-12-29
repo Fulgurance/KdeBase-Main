@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -18,7 +13,7 @@ class Target < ISM::Software
                                     -DBINARY_ICONS_RESOURCE=ON              \
                                     -DSKIP_INSTALL_ICONS=OFF                \
                                     -Wno-dev                                \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

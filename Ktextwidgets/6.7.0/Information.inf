@@ -10,29 +10,17 @@ WEBSITE
     https://github.com/KDE/ktextwidgets
 DEPENDENCIES
     @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
-
     @QtLibraries-Main:Qtspeech[6]>=6.0.0
-
     @KdeBase-Main:Kcompletion>=6.0.0 ~ <7.0.0
-
     @KdeBase-Main:Sonnet>=6.0.0 ~ <7.0.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-
     @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
-
     @QtLibraries-Main:Qtspeech[6]>=6.0.0
-
     @KdeBase-Main:Kcompletion>=6.0.0 ~ <7.0.0
-
     @KdeBase-Main:Sonnet>=6.0.0 ~ <7.0.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
