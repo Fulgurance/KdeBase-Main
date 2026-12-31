@@ -31,3 +31,5 @@ OPTIONS
         @KdeBase-Main:Polkit-Kde-Agent-1>=6.0.0 ~ <7.0.0
     buildDependencies:
         @KdeBase-Main:Polkit-Kde-Agent-1>=6.0.0 ~ <7.0.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
