@@ -27,3 +27,4 @@ BUILDDEPENDENCIES
     @ProgrammingTools-Main:Make
 BUILDREQUIREMENTS
     allowedLinkers: Bfd, Lld, Mold, Wild
+    recommendedLinker: Wild
